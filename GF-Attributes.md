@@ -1,6 +1,6 @@
 ## Point Attributes
 
-* fsizeright
+* [fsizeright](https://github.com/FabioGhibli/gf/wiki/fsizeright)
 * fsizeleft
 * fcurlright
 * fcurlleft
