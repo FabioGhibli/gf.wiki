@@ -1,1 +1,13 @@
-Build feather primitive
+Attributes needed
+
+prim
+
+point
+
+
+Attributes created
+
+
+prim
+
+point
